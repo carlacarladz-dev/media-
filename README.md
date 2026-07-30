@@ -1,1 +1,1 @@
-# media-
+Starter Media Store project.
